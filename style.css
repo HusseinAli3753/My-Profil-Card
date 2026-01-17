@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: rgb(211, 211, 211);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.countainer {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 370px;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+    border-radius: 24px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+.countainer::before {
+    content: '';
+    background: linear-gradient(to right, #fc45ff, #6836ff, #0d52ff, #6836ff, #fc45ff);
+    animation: animate_gradient 2.5s linear infinite;
+    background-size:200%;
+    position:absolute;
+    width: 100%;
+    height: 36%;
+    top: 0;
+    left: 0;
+    border-radius:  24px 24px 0 0;
+}
+
+.countainer .img {
+    position: relative;
+    width: 150px;
+    height: 150px;
+    background: linear-gradient(to right, #fc45ff, #6836ff, #0d52ff, #6836ff, #fc45ff);
+    animation: animate_gradient 2.5s linear infinite;
+    background-size: 200%;
+    border-radius: 50%;
+    padding: 3px;
+    margin-bottom: 10px;
+
+}
+
+.img .profile-img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    /* object-fit: cover; */
+    border: 3px solid white;
+}
+
+.countainer .text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: rgb(77, 77, 77);
+}
+
+.text .name {
+    font-size: 20px;
+    font-weight: 700;
+    /* text-align: center; */
+    text-transform: uppercase;
+    background: linear-gradient(to right, #fc45ff, #6836ff, #0d52ff, #6836ff, #fc45ff);
+    background-size:200%;
+    background-clip: text;
+    /* -webkit-background-clip: text;  */
+    -webkit-text-fill-color: transparent;
+    animation: animate_gradient 2.5s linear infinite;
+}
+
+@keyframes animate_gradient {
+    to {
+        background-position: 200%;
+    }
+}
+
+.text .job {
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.countainer .media_icons {
+    display: flex;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.media_icons .link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    border-radius: 50%;
+    font-size: 18px;
+    color: white;
+    margin: 0 8px;
+    width: 34px;
+    height: 34px;
+    background-color: #2261ff;
+}
+
+.countainer .buttons {
+    display: flex;
+    align-items: center;
+    margin-top: 25px;
+}
+
+.buttons .botton{
+    background-color: #4278ff;
+    border: none;
+    margin: 0 10px;
+    padding: 8px 24px;
+    border-radius: 24px;
+    color: white;
+    font-size: 14px;
+    font-weight: 400;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.buttons .botton:hover {
+    background-color: #2261ff;
+}
+
+.countainer .icons {
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    margin-top: 25px;
+}
+
+.icons .icon {
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    color: rgb(71, 71, 71);
+    border-right: 2px solid rgb(177, 177, 177);
+}
+
+.icon i {
+    font-size: 18px;
+    margin-right: 6px;
+}
+
+.icon:last-child {
+    border: none;
+}
